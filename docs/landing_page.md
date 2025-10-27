@@ -1,24 +1,28 @@
-# ¡Bienvenido al Proyecto ML3!
+# ¡Bienvenido al Proyecto Aprendizaje Automático de Doble Tarea para la Seguridad Vial! 🚀
 
-Esta es la página principal de mi Jupyter Book. Aquí encontrarás una visión general del proyecto y enlaces a las diferentes secciones y análisis realizados.
-
-*(En esta sección, escribe la introducción general a tu proyecto que fabricarás luego. Explica los objetivos, el contexto, etc.)*
+---
 
 ## Navegación del Libro
 
-Explora las siguientes secciones para conocer los detalles:
+Explora las siguientes secciones para conocer los detalles del proyecto:
 
 * [Introducción Original y Guías](intro.md)
 * [Notas sobre Markdown](markdown.md)
 * [Ejemplos de Notebooks Integrados](notebooks.ipynb)
-* [Procesamiento de Datos (Script)](procesamiento_script.md) ## Análisis y Cuadernos de Trabajo
+* [Procesamiento de Datos (Script)](procesamiento_script.md)
 
-Los siguientes cuadernos contienen los análisis y modelos desarrollados:
+---
 
-* [Cuaderno: Código no Semántico](cuadernos/codigo_no_sem.ipynb)
+## Análisis y Cuadernos de Trabajo
+
+Los siguientes cuadernos contienen los análisis y modelos desarrollados. El flujo de trabajo progresa desde el análisis inicial hasta la optimización final del modelo.
+
+* [Cuaderno: Código no Semántico (Última versión)](cuadernos/codigo_no_sem_ipynb_Latest.ipynb)
 * [Cuaderno: Modelo Original v1](cuadernos/modelo_original1.ipynb)
 * [Cuaderno: Modelos v2](cuadernos/modelos_v2.ipynb)
 * [Cuaderno: Modelos Optimizados](cuadernos/optimizados.ipynb)
+* [Cuaderno: Backup Estable](cuadernos/backupstable.ipynb)
 
 ---
-*Última actualización: (Puedes poner la fecha aquí)*
+
+*Última actualización: 8 de junio de 2025*
