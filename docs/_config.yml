@@ -1,6 +1,10 @@
 # Archivo de Configuración del Libro
 # Aprende más en [https://jupyterbook.org/configure/config.html](https://jupyterbook.org/configure/config.html)
-
+defaults:
+  - scope:
+      path: "references.bib"
+    values:
+      render_with_liquid: false
 title: Proyecto de prediccion de accidentes (ml3) # Título de tu libro
 author: Adriam # Tu nombre o usuario
 logo: logo.png # Ya tienes este archivo en ml3/docs/logo.png
